@@ -1,0 +1,12 @@
+# Binary
+lazy
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Claude
+.claude/
